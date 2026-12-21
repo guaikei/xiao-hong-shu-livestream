@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const FALLBACK_NAME = "xiaohongshu-livestream";
+const FALLBACK_NAME = "xiao-hong-shu-livestream";
 
 let cached = null;
 function skillName() {
